@@ -1,0 +1,37 @@
+[
+  {
+    "imageUrl": "assets/images/Mask Group 4.png",
+    "title": "Đà Nẵng - Bà Nà - Hội An",
+    "date": "30/01/2024",
+    "price": "400 USD",
+    "days": "3 ngày"
+  },
+  {
+    "imageUrl": "assets/images/Mask Group 5.png",
+    "title": "Melbourne - Sydney",
+    "date": "15/06/2024",
+    "price": "600 USD",
+    "days": "5 ngày"
+  },
+  {
+    "imageUrl": "assets/images/Mask Group 6.png",
+    "title": "Hà Nội - Vịnh Hạ Long",
+    "date": "28/01/2024",
+    "price": "300 USD",
+    "days": "3 ngày"
+  },
+  {
+    "imageUrl": "assets/images/hoguom.png",
+    "title": "Hà Nội - Phố cổ & Hồ Gươm",
+    "date": "10/03/2024",
+    "price": "150 USD",
+    "days": "2 ngày"
+  },
+  {
+    "imageUrl": "assets/images/dragon-bridge-03 2.png",
+    "title": "Đà Nẵng - Cầu Rồng & biển Mỹ Khê",
+    "date": "05/04/2024",
+    "price": "220 USD",
+    "days": "2 ngày"
+  }
+]

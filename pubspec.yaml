@@ -1,0 +1,104 @@
+name: flutter_application_1_fellow4u_1
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.3.0
+  cloud_firestore: ^6.2.0
+  provider: ^6.1.5+1
+  image_picker: ^1.2.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  sensors_plus: ^7.0.0
+  http: ^1.6.0
+  shared_preferences: ^2.3.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+  mockito: ^5.6.3
+  build_runner: ^2.13.1
+
+
+flutter:
+
+  # Ensures that Material Icons are included
+  uses-material-design: true
+
+  # Adding assets section for images or other resources
+  
+  assets:
+    - assets/data/tours.json
+    - assets/data/travel_news.json
+    - assets/data/favourite_news.json
+    - assets/images/bull.jpg
+    - assets/images/Group 176.png
+    - assets/images/Group 3.png
+    - assets/images/Group 8.png
+    - assets/images/Group 10.png
+    - assets/images/Group 9.png
+    - assets/images/Logo.png
+    - assets/images/Vector 7.png
+    - assets/images/Group 108.png
+    - assets/images/Group 107.png
+    - assets/images/Vector 5.png
+    - assets/images/Vector 8.png
+    - assets/images/Group 98.png
+    - assets/images/Group 99.png
+    - assets/images/Group 101.png
+    - assets/images/Group 177.png
+    - assets/images/envelope.png
+    - assets/images/Vector 1.png
+    - assets/images/Vector.png
+    - assets/images/Vector 6.png
+    - assets/images/Mask Group.png
+    - assets/images/Mask Group 1.png
+    - assets/images/Mask Group 2.png
+    - assets/images/Emmy.png
+    - assets/images/Tuan.png
+    - assets/images/Mask Group 3.png
+    - assets/images/Mask Group 4.png
+    - assets/images/Mask Group 5.png
+    - assets/images/Mask Group 6.png
+    - assets/images/Mask Group 7.png
+    - assets/images/Mask Group 8.png
+    - assets/images/Mask Group 9.png
+    - assets/images/Group 9.1.png
+    - assets/images/Group 10.1.png
+    - assets/images/Group 11.png
+    - assets/images/Group 12.png
+    - assets/images/Group 13.png
+    - assets/images/image 3.png
+    - assets/images/dragon-bridge-03 2.png
+    - assets/images/Tuan Tran 2.png
+    - assets/images/Khai 2.png
+    - assets/images/Emmy 2.png
+    - assets/images/duc ba.png
+    - assets/images/hoguom.png
+    - assets/images/mausoleum.png
+    - assets/images/vanmieu.png
+    - assets/images/dinh.png
+    - assets/images/khaiho.png
+    - assets/images/1.jpg
+    - assets/images/hoi_an_night_market 1.png
+    - assets/images/Mask Group (1).png
+    - assets/images/Mask Group (2).png
+    - assets/images/nen profile.png
+    - assets/images/Mask Group 3.2.png
+
+
+
+  # Uncomment the following to add more images if needed
+  #   - assets/images/another_image.png
